@@ -46,7 +46,7 @@
   --line:#ebebed;
   --line-2:#dcdce0;
   --card-line:#c6c6cc;
-  --card-fill:#f3f3f5;
+  --card-fill:#ededf0;
   --card-line-h:#9e9ea6;
   --accent:#0a0a0b;       /* monochrome: the accent is ink */
   --accent-ink:#0a0a0b;
@@ -75,7 +75,7 @@
   --line:#242427;
   --line-2:#34343a;
   --card-line:#4a4a52;
-  --card-fill:#17171a;
+  --card-fill:#1a1a1e;
   --card-line-h:#6a6a74;
   --accent:#f5f5f6;
   --accent-ink:#f5f5f6;
@@ -190,9 +190,9 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
 /* ---------- work cards ---------- */
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 @media(max-width:760px){.work-grid{grid-template-columns:1fr}}
-.card{border:1px solid var(--card-line);border-radius:var(--radius-lg);overflow:hidden;background:var(--card-fill);
+.card{border:0;border-radius:var(--radius-lg);overflow:hidden;background:var(--card-fill);
   cursor:pointer;display:flex;flex-direction:column;transition:box-shadow .3s ease,border-color .25s ease,transform .3s cubic-bezier(.2,.7,.2,1)}
-.card:hover{box-shadow:var(--shadow);border-color:var(--card-line-h);transform:translateY(-4px)}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
 .card .shot{position:relative;overflow:hidden;min-height:216px;background:var(--bg-2);
   display:flex;justify-content:center;gap:18px;align-items:flex-end;padding:28px 28px 0;border-bottom:1px solid var(--line)}
 .card .shot .ph{width:164px;border-radius:16px 16px 0 0;border:1px solid var(--line-2);border-bottom:none;
@@ -218,6 +218,8 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
 .card .outcome .o-lbl{font-size:12px;color:var(--muted)}
 .card .more{margin-top:18px;color:var(--ink);font-weight:600;font-size:14px;display:inline-flex;gap:8px;align-items:center;transition:gap .25s}
 .card:hover .more{gap:12px}
+.card .chip:not(.live){border-color:var(--card-line)}
+.card .outcome{border-top-color:var(--card-line)}
 .card.feature{grid-column:1/-1}
 @media(min-width:761px){.card.feature{display:grid;grid-template-columns:1.25fr 1fr}.card.feature .shot.wide{height:100%}.card.feature .shot.wide img{max-height:none;height:100%;min-height:300px}.card.feature .body{align-self:center}.card.feature p{-webkit-line-clamp:3;line-clamp:3}}
 
