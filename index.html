@@ -212,6 +212,8 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
 .card .outcome .o-lbl{font-size:12px;color:var(--muted)}
 .card .more{margin-top:18px;color:var(--ink);font-weight:600;font-size:14px;display:inline-flex;gap:8px;align-items:center;transition:gap .25s}
 .card:hover .more{gap:12px}
+.card.feature{grid-column:1/-1}
+@media(min-width:761px){.card.feature{display:grid;grid-template-columns:1.25fr 1fr}.card.feature .shot.wide{height:100%}.card.feature .shot.wide img{max-height:none;height:100%;min-height:300px}.card.feature .body{align-self:center}.card.feature p{-webkit-line-clamp:3;line-clamp:3}}
 
 /* home summary */
 .summary{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;
@@ -369,13 +371,13 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
       <div class="hero-left">
         <div class="eyebrow rise" style="--d:0s">
           <span>Product Design Leader</span><span class="d"></span>
-          <span>Fintech · Crypto · Beyond</span><span class="d"></span>
+          <span>Fintech · AI · B2B</span><span class="d"></span>
           <span>Lagos</span>
         </div>
         <h1 class="head rise" style="--d:.06s">I lead product design — and I'm still in the file.</h1>
-        <p class="lede rise" style="--d:.13s">Player-coach design leader for fintech and crypto products. I set the direction and build the team, and I <b>still own the flows in Figma</b> that move the numbers.</p>
+        <p class="lede rise" style="--d:.13s">Player-coach design leader for fintech, AI and B2B products. I set the direction and build the team, and I <b>still own the flows in Figma</b> that move the numbers.</p>
         <div class="hero-cta rise" style="--d:.2s">
-          <span class="btn btn-main" data-route="peniremit">See the work
+          <span class="btn btn-main" data-route="raisen">See the work
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
           <span class="btn btn-ghost" data-route="about">About me</span>
         </div>
@@ -400,7 +402,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
       <div class="tile"><div class="num" data-to="1.2" data-pre="$" data-suf="B+" data-dec="1">$1.2B+</div><div class="lbl">Cumulative on-chain volume shipped</div><div class="src">Peniwallet</div></div>
       <div class="tile"><div class="num" data-to="9000" data-suf="+">9,000+</div><div class="lbl">Users in the first 10 weeks</div><div class="src">Peniremit</div></div>
       <div class="tile"><div class="num" data-to="40" data-suf="%">40%</div><div class="lbl">Faster task completion for analysts</div><div class="src">Capitalyze</div></div>
-      <div class="tile"><div class="num" data-to="6" data-suf="">6</div><div class="lbl">Products shipped, fintech to health-AI</div><div class="src">2019 → now</div></div>
+      <div class="tile"><div class="num" data-to="7" data-suf="">7</div><div class="lbl">Products shipped, fintech to AI</div><div class="src">2019 → now</div></div>
     </div>
   </header>
 
@@ -408,12 +410,24 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
     <div class="sec-head">
       <div>
         <div class="sec-tag">Selected work</div>
-        <h2>Six products, decisions you can inspect</h2>
+        <h2>Seven products, decisions you can inspect</h2>
       </div>
       <p>Each opens on its own page: the outcome, the call I made, the tradeoff, and exactly which pixels were mine versus the team's.</p>
     </div>
 
     <div class="work-grid">
+      <div class="card feature" data-route="raisen">
+        <div class="shot wide"><img src="img/raisen-campaign.jpg" alt="Raisen hiring campaign"></div>
+        <div class="body">
+          <div class="chiprow"><span class="chip live">Founder &amp; Designer</span><span class="chip">AI voice agents</span><span class="chip">B2B + consumer</span></div>
+          <h3>Raisen</h3>
+          <div class="role">AI voice interviews for hiring teams and candidates</div>
+          <p>Designed and built solo: hiring teams run first rounds with one link, candidates practise on the same engine — and every AI score shows its evidence.</p>
+          <div class="outcome"><div><div class="o-num">1,500+</div><div class="o-lbl">users</div></div><div><div class="o-num">2</div><div class="o-lbl">bootcamps adopted it</div></div></div>
+          <span class="more">Read the case study →</span>
+        </div>
+      </div>
+
       <div class="card" data-route="peniremit">
         <div class="shot"><img class="ph" src="img/peniremit-home.jpg" alt="Peniremit home"><img class="ph two" src="img/peniremit-select-token.jpg" alt="Peniremit Smart Spend"></div>
         <div class="body">
@@ -497,12 +511,62 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   </section>
 </section>
 
+<!-- ============================ RAISEN ============================ -->
+<section id="view-raisen" class="view case-view" hidden>
+  <div class="wrap">
+    <span class="back" data-route="home">← All work</span>
+    <div class="case-head">
+      <div class="case-id">01 — Raisen</div>
+      <h1 class="case-title">An AI interviewer people can trust, on both sides of the table</h1>
+      <div class="case-meta">Founder &amp; Product Designer · Solo-built · 2025 → now · AI voice agents · live at raisen.org</div>
+      <p class="sub">Raisen runs first-round interviews by voice. Hiring teams send one link, every applicant does the same structured AI interview, and the team gets a ranked shortlist with transcripts. Candidates use the same engine to practise for free. I founded it, designed it and built it myself, from the first sketch to production code.</p>
+    </div>
+    <div class="kpis">
+      <div class="k"><div class="n">1,500+</div><div class="l">users across both sides</div></div>
+      <div class="k"><div class="n">2</div><div class="l">bootcamps built it into their curriculum</div></div>
+      <div class="k"><div class="n">85%+</div><div class="l">saw practised questions in real interviews</div></div>
+      <div class="k"><div class="n">1 link</div><div class="l">no scheduling for first rounds</div></div>
+    </div>
+    <div class="browser"><div class="bar"><i></i><i></i><i></i><span class="u">raisen.org / hiring / new campaign</span></div><img src="img/raisen-new-campaign.jpg" alt="Raisen new hiring campaign setup"></div>
+    <div class="shot-lab">Campaign setup · role, questions, rubric and one invite link</div>
+    <div class="story">
+      <div class="step"><h4>The problem</h4><p>First-round interviews eat a week of every hire, mostly in scheduling. Unstructured calls reward small talk over skill, and strong candidates lose offers to nerves. AI could fix all three — but an AI score is useless if the recruiter doesn't trust it, and harmful if it isn't fair.</p></div>
+      <div class="step"><h4>Two sides, one engine</h4><p>I designed one voice-interview engine with two front doors. <b>Hiring teams</b> set up a campaign — write their own questions or draft them from the job description, set a rubric and a time per answer — then share a single link. <b>Candidates</b> practise on the same engine: resume-based mock interviews, a choice of mode and interviewer, and specific feedback after every session.</p></div>
+      <div class="pull">The AI recommends. A human decides — and can see exactly why.</div>
+      <div class="step"><h4>The call I made</h4><p>Every AI score is <b>tied to the quoted moment in the answer that earned it</b>. A recruiter never sees a bare number; they see the line the candidate said and how it mapped to the rubric. If they disagree with the AI, they can tell in seconds and override it. That single decision is what turns an AI score from a black box into something a hiring manager will actually use.</p></div>
+      <div class="step"><h4>Fair by default</h4><p>Everyone in a campaign gets the same questions in the same order, scored against the same rubric. Consent comes before any recording. The candidate always knows they're talking to an AI, and the live screen shows a running transcript so nothing feels hidden.</p></div>
+      <div class="step"><h4>The outcome</h4><p>Raisen is live with 1,500+ users. Two bootcamps built it into their graduation curriculum for interview prep, and 85%+ of surveyed candidates said questions they practised came up in their real interviews.</p></div>
+    </div>
+    <div class="vwrap"><div class="vgrid">
+      <div><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="u">hiring / campaign</span></div><img src="img/raisen-campaign.jpg" alt="Campaign results and shortlist"></div><div class="shot-lab">Review &amp; share · ranked candidates, scores by rubric</div></div>
+      <div><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="u">interview / live</span></div><img src="img/raisen-live.jpg" alt="Live AI voice interview"></div><div class="shot-lab">Live voice interview · transcript and recording state</div></div>
+      <div><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="u">practice / home</span></div><img src="img/raisen-practice-home.jpg" alt="Candidate practice home"></div><div class="shot-lab">Candidate home · readiness score and recent sessions</div></div>
+      <div><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="u">practice / set up</span></div><img src="img/raisen-modes.jpg" alt="Mock interview setup"></div><div class="shot-lab">Set up · interview type, length, mode and interviewer</div></div>
+    </div></div>
+    <h4 class="sub-h">How I built it</h4>
+    <div class="kpis" style="margin-top:18px">
+      <div class="k"><div class="n" style="font-size:18px">Figma</div><div class="l">flows, states and components designed first</div></div>
+      <div class="k"><div class="n" style="font-size:18px">Figma MCP</div><div class="l">designs pulled straight into Claude Code</div></div>
+      <div class="k"><div class="n" style="font-size:18px">Claude Code</div><div class="l">production front-end and logic, written with AI</div></div>
+      <div class="k"><div class="n" style="font-size:18px">GitHub</div><div class="l">every change through the repo, then deployed</div></div>
+    </div>
+    <p class="shot-lab" style="margin-top:12px">Stack: Supabase for data and auth · ElevenLabs for the voice agent · OpenAI for scoring · hosted on Cloudflare. Started on Lovable, then rebuilt as its own codebase to scale.</p>
+    <div class="split">
+      <div class="pane ic"><div class="ph2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11.5V5a2 2 0 0 1 4 0v6M13 7a2 2 0 0 1 4 0v5m0-3a2 2 0 0 1 4 0v6a6 6 0 0 1-6 6h-2.5a5 5 0 0 1-3.9-1.9l-3.3-4.2a2 2 0 0 1 3-2.6l1.2 1.2"/></svg><div><div class="t">What I designed</div><div class="k">Product design</div></div></div>
+        <ul><li>The full agent lifecycle: campaign setup, the live voice interview, and the review-and-share dashboard</li><li>Evidence-linked scoring — every score tied to a quoted answer</li><li>The candidate practice flow: set-up, modes, feedback and shareable benchmark scores</li><li>The design system behind both sides</li></ul></div>
+      <div class="pane lead"><div class="ph2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg><div><div class="t">What I built and decided</div><div class="k">Founder / build</div></div></div>
+        <ul><li>Product strategy, positioning and pricing as solo founder</li><li>The production build in Claude Code, from Figma via the Figma MCP</li><li>The move off Lovable to an owned, scalable codebase</li><li>Bootcamp partnerships and the candidate feedback loop</li></ul></div>
+    </div>
+    <div class="case-nav"><a data-route="home">← All work</a><a data-route="peniremit">Next: Peniremit →</a></div>
+  </div>
+</section>
+
 <!-- ============================ PENIREMIT ============================ -->
 <section id="view-peniremit" class="view case-view" hidden>
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">01 — Peniremit</div>
+      <div class="case-id">02 — Peniremit</div>
       <h1 class="case-title">Making a basket of tokens spend like one number</h1>
       <div class="case-meta">Lead Product Designer · SMC / Penilabs · 2026 · 0→1 · launched April 2026</div>
       <p class="sub">Peniremit lets anyone pay bills — airtime, data, cable TV, electricity — and send to bank accounts directly with crypto. The hard part was never the blockchain. It was making a volatile, multi-token balance feel as simple and predictable as spending cash.</p>
@@ -532,7 +596,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
       <div class="pane lead"><div class="ph2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M15 11a3 3 0 1 0-2-5.2M3 20a6 6 0 0 1 12 0M14.5 14.2A6 6 0 0 1 21 20"/></svg><div><div class="t">What I led the team on</div><div class="k">Leadership</div></div></div>
         <ul><li>Product vision, roadmap and scope with PM and engineering</li><li>The "tithing vs spend-and-save" call — reframed a single-faith feature into a flexible set-aside, settled with research across ~30 community and ~20 external users</li><li>Design-system scoping so the team shipped consistently</li><li>The 300+ tester-community loop feeding real usage into decisions</li></ul></div>
     </div>
-    <div class="case-nav"><a data-route="home">← All work</a><a data-route="peniwallet">Next: Peniwallet →</a></div>
+    <div class="case-nav"><a data-route="raisen">← Raisen</a><a data-route="peniwallet">Next: Peniwallet →</a></div>
   </div>
 </section>
 
@@ -541,7 +605,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">02 — Peniwallet</div>
+      <div class="case-id">03 — Peniwallet</div>
       <h1 class="case-title">The redesign that cost users money — and what I did about it</h1>
       <div class="case-meta">Lead Product Designer · SMC / Penilabs · Non-custodial · 5 chains</div>
       <p class="sub">Peniwallet is a self-custody wallet across BNB Chain, Solana, Ethereum, TON and BASE — send, receive, swap and track assets with the keys in the user's hands. This is the case study I'm most honest about, because the strongest decision I made here started as a mistake.</p>
@@ -585,7 +649,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">03 — Capitalyze</div>
+      <div class="case-id">04 — Capitalyze</div>
       <h1 class="case-title">Terminal-grade depth, without the terminal learning curve</h1>
       <div class="case-meta">Product Designer · 2023 → 2025 · Desktop data platform</div>
       <p class="sub">Capitalyze is a financial-intelligence terminal for institutional investors — financial statements, custom charts, 13F ownership, insider activity and a 100+ criteria screener in one place. Benchmarked against Koyfin, the brief was blunt: the same depth, but cleaner and faster to read. For an analyst, every extra click is a tax paid hundreds of times a day.</p>
@@ -628,7 +692,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">04 — Retina-AI</div>
+      <div class="case-id">05 — Retina-AI</div>
       <h1 class="case-title">In a diagnostic, the UI's first job is to refuse bad input</h1>
       <div class="case-meta">Product Designer · RETINA-AI Galaxy™ · Clinical study · not FDA-approved</div>
       <p class="sub">RETINA-AI Galaxy™ is an AI-assisted retinal screening platform used in clinical settings. A technician captures fundus images; the model grades them for disease. I designed the clinician-facing experience — where the problem isn't delight, it's trust: the system has to catch a bad image, say exactly what's wrong in plain language, and never let an unreliable capture reach a diagnosis.</p>
@@ -669,7 +733,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">05 — Chipper Cash</div>
+      <div class="case-id">06 — Chipper Cash</div>
       <h1 class="case-title">Rebuilding onboarding around trust — and reading the result off the funnel</h1>
       <div class="case-meta">Lead Product Designer, CX · Payments · US / UK / Africa</div>
       <p class="sub">Chipper Cash is one of Africa's largest consumer payment apps. I led CX design across onboarding, account statements, customer-journey mapping and regulatory disclosure — work that ran through product, engineering, legal and compliance. The through-line: make a high-trust financial product feel effortless, and measure every change against the funnel.</p>
@@ -713,7 +777,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap">
     <span class="back" data-route="home">← All work</span>
     <div class="case-head">
-      <div class="case-id">06 — Bitmama</div>
+      <div class="case-id">07 — Bitmama</div>
       <h1 class="case-title">Rebuilding a crypto exchange from the user up</h1>
       <div class="case-meta">Product Designer · Crypto exchange · mobile + web</div>
       <p class="sub">Bitmama is a blockchain platform for buying, selling, exchanging, storing and investing in crypto. Users had too much information and too little flexibility. So I started not with screens but with research — why people left, what they valued, and what they actually needed — then rebuilt the experience end to end against those findings.</p>
@@ -756,16 +820,16 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
     <div class="about-body">
       <p>I'm Bright Anyanwu, a Lagos-based product design leader. I currently lead Product and Product Design at <b>SMC / Penilabs</b>, where I own the strategy for Peniwallet and Peniremit and still design the flows myself.</p>
       <p>Before this I built across African and global fintech — payments and CX at <b>Chipper Cash</b>, a research-led rebuild at <b>Bitmama</b>, investor tooling at <b>Capitalyze</b>, clinician-facing health-AI at <b>Retina-AI</b>, and operations work at <b>Deel</b>. My throughline is high-trust products: payments, wallets, diagnostics — the places where a design mistake has a real cost, and a good decision compounds.</p>
-      <p>I also founded <b>Raisen</b> (raisen.org), a solo-built AI career-prep product now past 1,500 users — which is where a lot of my AI-native build practice comes from.</p>
-      <p>Increasingly I work the way the strongest product-design teams now do — <b>designing and building in the same breath</b>. I prototype and ship in code with Claude Code and Lovable, so an idea reaches something real fast instead of waiting on a handoff. This site is one small example: designed and built by me, end to end.</p>
+      <p>I also founded <b>Raisen</b> (raisen.org), a solo-built AI voice-interview platform with 1,500+ users: hiring teams run first-round interviews with it, and candidates practise on the same engine. It's where a lot of my AI-native build practice comes from.</p>
+      <p>Increasingly I work the way the strongest product-design teams now do — <b>designing and building in the same breath</b>. I prototype and ship in code with Claude Code, the Figma MCP and GitHub, so an idea reaches something real fast instead of waiting on a handoff. This site is one small example: designed and built by me, end to end.</p>
     </div>
     <h4 class="sub-h">How I work</h4>
     <div class="approach-grid">
       <div class="acard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Curiosity before the redline</h3><p>When a designer's work misses the mark, I ask <span class="k">why</span> they made the call before I give feedback — their reasoning is sometimes better than mine. Disagreements get settled with evidence and user research, not hierarchy.</p></div>
-      <div class="acard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>AI-native by default</h3><p>I design and build with AI in the loop every day — <span class="k">Claude Code</span> for prototyping and real front-ends, <span class="k">Lovable</span> for production builds. It's how I move from idea to clickable fast.</p></div>
+      <div class="acard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>AI-native by default</h3><p>I design and build with AI in the loop every day — <span class="k">Claude Code</span> with the <span class="k">Figma MCP</span> to turn designs into real front-ends, shipped through <span class="k">GitHub</span>; <span class="k">Lovable</span> for fast prototypes. It's how I move from idea to clickable fast.</p></div>
       <div class="acard"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/></svg></div><h3>Ship early, loop tight</h3><p>Distributed team, async by default. I'd rather have the honest conversation on day two than a painful one on day ten — share rough, critique early, iterate. And I own my misses out loud.</p></div>
     </div>
-    <div class="case-nav"><a data-route="home">← All work</a><a data-route="peniremit">Start with Peniremit →</a></div>
+    <div class="case-nav"><a data-route="home">← All work</a><a data-route="raisen">Start with Raisen →</a></div>
   </div>
 </section>
 </main>
@@ -775,8 +839,8 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
   <div class="wrap foot-in">
     <div class="foot-top" style="display:flex;justify-content:space-between;align-items:center;gap:40px 64px;flex-wrap:wrap">
     <div class="foot-main" style="flex:1 1 420px;min-width:0">
-    <h2>Let's build something people trust with their money.</h2>
-    <p>Open to senior and lead product design roles — fintech-leaning, but the craft travels across industries.</p>
+    <h2>Let's build products people trust.</h2>
+    <p>Open to senior and lead product design roles in fintech, AI and B2B SaaS — remote or relocation.</p>
     <div class="foot-row">
       <span class="email-box"><span class="addr">ulltimatealpha@gmail.com</span><button class="copy" id="copyBtn" type="button">Copy</button></span>
     </div>
@@ -784,6 +848,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
       <a href="https://www.linkedin.com/in/bright-anyanwu" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a href="https://alphabright.pro" target="_blank" rel="noopener">alphabright.pro ↗</a>
       <a href="https://raisen.org" target="_blank" rel="noopener">Raisen ↗</a>
+      <a href="Bright_Anyanwu_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
     </div>
     </div>
     <div class="toptal-badge" style="flex:0 0 auto">
@@ -811,7 +876,7 @@ h1.head{font-weight:800;letter-spacing:-.035em;line-height:.98;margin:22px 0 0;
     applyTheme(t); try{localStorage.setItem('theme_v2',t);}catch(e){}
   });
 
-  var routes=['home','peniremit','peniwallet','capitalyze','retina','chipper','bitmama','about'];
+  var routes=['home','raisen','peniremit','peniwallet','capitalyze','retina','chipper','bitmama','about'];
   var current='home';
   function elFor(r){ return document.getElementById('view-'+r); }
   function setNav(r){
